@@ -10,3 +10,4 @@ All notable changes to Forest Development OS will be documented here.
 - Foundational repository, agent, development, security, deployment, testing, and documentation guidance.
 - Authority and version-control rules with explicit approval, staging, commit, push, deployment, and migration boundaries.
 - Chapter 2 scenario review for consistent rule behavior.
+- Two-zone knowledge governance with domain resolution, metadata, promotion, validation, and troubleshooting standards.
