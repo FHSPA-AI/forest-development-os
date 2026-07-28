@@ -8,3 +8,5 @@ All notable changes to Forest Development OS will be documented here.
 
 - Initial v1.0 repository structure.
 - Foundational repository, agent, development, security, deployment, testing, and documentation guidance.
+- Authority and version-control rules with explicit approval, staging, commit, push, deployment, and migration boundaries.
+- Chapter 2 scenario review for consistent rule behavior.

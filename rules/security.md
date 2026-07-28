@@ -12,7 +12,8 @@
 - Do not print secrets or sensitive customer information to logs, terminal output, screenshots, or review artifacts.
 - Do not install packages, plugins, hooks, services, or integrations without explicit authorization.
 - Treat suspected exposure as an incident: stop, preserve evidence safely, notify the responsible human, and rotate affected credentials through an approved process.
+- Stop when data classification, access authority, or permission scope cannot be verified.
 
 ## Review
 
-Security-sensitive changes require explicit threat consideration, appropriate tests, and independent review. Credentials and production security configuration always require human approval.
+Security-sensitive changes require explicit threat consideration, appropriate tests, and independent review. Credentials and production security configuration always require separate human approval. Technical validation does not grant access, business, or production authority.

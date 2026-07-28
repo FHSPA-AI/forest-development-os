@@ -12,6 +12,9 @@
 - Clearly distinguish passed checks, failed checks, and checks not run.
 - Do not weaken or remove tests merely to obtain a passing result.
 - Use synthetic or properly sanitized data; never use customer data in repository fixtures.
+- Report what technical behavior the evidence proves and what it does not prove.
+- Do not treat passing tests, builds, scans, or health checks as business approval, deployment permission, or migration authority.
+- Stop release or completion claims when required evidence is missing, contradictory, or stale.
 
 ## Review
 

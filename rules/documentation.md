@@ -16,4 +16,12 @@
 
 ## Accuracy and Safety
 
-Date time-sensitive records and identify their owner when known. Remove or correct stale guidance promptly. Documentation must not contain secrets, customer data, or other protected information.
+Date time-sensitive records and identify their owner when known. Record status,
+version, approver or approval record, and effective date when a document is
+intended to serve as Approved authority. A filename alone must not establish
+authority.
+
+Remove or correct stale guidance promptly. Documentation must not contain
+secrets, customer data, or other protected information. When status or authority
+cannot be verified, label the material for review and stop operational use
+rather than guessing.
