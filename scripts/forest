@@ -1,0 +1,141 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+usage() {
+  cat <<'EOF'
+Forest Command Interface
+
+Usage:
+  bash scripts/forest [command]
+
+Commands:
+  explore  Print a read-only repository investigation task
+  review   Print an independent change-review task
+  verify   Print a verification task
+  docs     Print a documentation-research task
+  help     Show this help
+
+This interface prints task templates only. It does not run Codex.
+EOF
+}
+
+case "${1:-help}" in
+  help|-h|--help)
+    usage
+    ;;
+  explore)
+    cat <<'EOF'
+Forest Development OS Task
+
+Project: <target project>
+Capability: Forest Explorer
+Task: <investigation goal>
+Scope: Read-only inspection within the approved repository boundary.
+
+Constraints:
+- Confirm the real repository root and current Git state first.
+- Do not modify any files.
+- Do not install dependencies or change configuration.
+- Do not connect to servers or access production data.
+- Do not commit or push.
+- Use governed knowledge only as operational authority.
+- Treat missing, conflicting, or unverified information as Review Required.
+
+Deliverables:
+1. Confirmed current state with evidence.
+2. Relevant files, dependencies, and repository boundaries.
+3. Risks, conflicts, unknowns, and missing information.
+4. Safest next actions, without implementation.
+
+Stop Condition:
+Stop after the report and wait for human approval.
+EOF
+    ;;
+  review)
+    cat <<'EOF'
+Forest Development OS Task
+
+Project: <target project>
+Capability: Forest Reviewer
+Task: <change set or approved scope to review>
+Scope: Read-only review of the explicitly identified change set.
+
+Constraints:
+- Confirm the real repository root and record existing Git changes first.
+- Do not modify any files.
+- Do not stage, commit, push, deploy, or migrate a database.
+- Preserve unrelated tracked and untracked user files.
+- Technical verification does not grant business approval.
+- Stop when authority, scope, or repository boundaries are unclear.
+
+Deliverables:
+1. Findings ranked by impact with exact evidence.
+2. Scope deviations, missing tests, and documentation gaps.
+3. Security, privacy, deployment, and authority concerns.
+4. Clear pass, conditional pass, or changes-required result.
+
+Stop Condition:
+Stop after the review and wait for human approval.
+EOF
+    ;;
+  verify)
+    cat <<'EOF'
+Forest Development OS Task
+
+Project: <target project>
+Capability: Forest Verification
+Task: <approved claim or change to verify>
+Scope: Read-only verification within the explicitly approved boundary.
+
+Constraints:
+- Confirm the real repository root and preserve the starting Git state.
+- Do not modify any files.
+- Do not stage, commit, push, deploy, or migrate a database.
+- Run only approved, local, non-destructive checks.
+- Separate file, test, runtime, deployment, and business approval status.
+- Report skipped or unavailable checks without guessing.
+
+Deliverables:
+1. Claim-by-claim verification evidence.
+2. Commands or checks run and their results.
+3. Unverified claims, limitations, and required approvals.
+4. Final status that does not exceed the evidence.
+
+Stop Condition:
+Stop after the verification report and wait for human approval.
+EOF
+    ;;
+  docs)
+    cat <<'EOF'
+Forest Development OS Task
+
+Project: <target project>
+Capability: Forest Documentation Researcher
+Task: <documentation question>
+Scope: Read-only research using approved sources within the stated boundary.
+
+Constraints:
+- Do not modify any files.
+- Do not install dependencies or change configuration.
+- Do not connect to production systems.
+- Do not commit or push.
+- Cite the source and distinguish verified facts from inference.
+- Treat intake material as evidence, not governed authority.
+- Treat unresolved conflicts and missing approval records as Review Required.
+
+Deliverables:
+1. Source-backed answer.
+2. Sources, versions, dates, and applicable scope.
+3. Conflicts, unknowns, and possible staleness.
+4. Recommended documentation action, without making the change.
+
+Stop Condition:
+Stop after the research report and wait for human approval.
+EOF
+    ;;
+  *)
+    printf 'Unknown command: %s\n\n' "$1" >&2
+    usage >&2
+    exit 2
+    ;;
+esac

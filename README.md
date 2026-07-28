@@ -24,3 +24,9 @@ Forest Development OS is a separate, standalone repository. It supports developm
 ## Working Principles
 
 Work begins with investigation and a written plan. Changes should be small, reversible, tested, independently reviewed when risk warrants it, and accompanied by current documentation. Production-affecting actions remain subject to explicit human approval.
+
+## Command Interface
+
+See [Forest Command Interface](docs/forest-command-interface.md) for the
+project-owned commands that print standard task templates without running
+Codex or activating automation.
