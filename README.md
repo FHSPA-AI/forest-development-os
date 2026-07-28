@@ -27,6 +27,18 @@ Work begins with investigation and a written plan. Changes should be small, reve
 
 ## Command Interface
 
-See [Forest Command Interface](docs/forest-command-interface.md) for the
-project-owned commands that print standard task templates without running
-Codex or activating automation.
+Run Forest Console from this repository:
+
+```bash
+bash scripts/forest
+```
+
+The no-argument form opens an interactive menu. Direct commands remain
+available for `explore`, `review`, `verify`, and `docs`; `status` reports the
+current repository, Git branch, clean/dirty state, and working directory.
+Use `bash scripts/forest help` for concise command help.
+
+See [Forest Console](docs/forest-command-interface.md) for complete usage,
+manual test steps, boundaries, and rollback instructions. The console prints
+task templates and local status only; it does not run Codex or activate
+automation.

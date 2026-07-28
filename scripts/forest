@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+repository_root="$(cd "$script_dir/.." && pwd)"
+repository_name="$(basename "$repository_root")"
+
 usage() {
   cat <<'EOF'
-Forest Command Interface
+Forest Console v1.0
 
 Usage:
   bash scripts/forest [command]
@@ -13,11 +17,57 @@ Commands:
   review   Print an independent change-review task
   verify   Print a verification task
   docs     Print a documentation-research task
+  status   Print repository and working-directory status
   help     Show this help
 
-This interface prints task templates only. It does not run Codex.
+With no command, Forest Console opens an interactive menu.
+It prints task templates and status only. It does not run Codex.
 EOF
 }
+
+menu() {
+  cat <<EOF
+========================================
+Forest Development OS
+========================================
+
+Current Project:
+$repository_name
+
+1. Explore Project
+2. Plan Next Task
+3. Review Changes
+4. Verify Project
+5. Documentation
+6. Status
+Q. Quit
+EOF
+
+  printf '\nSelect an option: '
+  if ! IFS= read -r selection; then
+    printf '\nNo selection received.\n' >&2
+    return 1
+  fi
+
+  case "${selection,,}" in
+    1) "$BASH" "$script_dir/forest" explore ;;
+    2) "$BASH" "$script_dir/forest" plan ;;
+    3) "$BASH" "$script_dir/forest" review ;;
+    4) "$BASH" "$script_dir/forest" verify ;;
+    5) "$BASH" "$script_dir/forest" docs ;;
+    6) "$BASH" "$script_dir/forest" status ;;
+    q) return 0 ;;
+    *)
+      printf 'Unknown selection: %s\n' "$selection" >&2
+      return 2
+      ;;
+  esac
+}
+
+if [[ $# -eq 0 ]]; then
+  menu
+  exit $?
+fi
 
 case "${1:-help}" in
   help|-h|--help)
@@ -51,6 +101,33 @@ Stop Condition:
 Stop after the report and wait for human approval.
 EOF
     ;;
+  plan)
+    cat <<'EOF'
+Forest Development OS Task
+
+Project: <target project>
+Capability: Forest Planner
+Task: <approved planning goal>
+Scope: Read-only planning within the approved repository boundary.
+
+Constraints:
+- Confirm the real repository root and current Git state first.
+- Investigate relevant files and dependencies before proposing changes.
+- Do not modify any files.
+- Do not install dependencies or change configuration.
+- Do not commit, push, deploy, or migrate a database.
+- Identify approval gates and stop when authority or scope is unclear.
+
+Deliverables:
+1. Confirmed current state and acceptance criteria.
+2. Small, ordered implementation steps with affected files.
+3. Risks, verification approach, and approval requirements.
+4. Reversible rollback approach.
+
+Stop Condition:
+Stop after the plan and wait for human approval.
+EOF
+    ;;
   review)
     cat <<'EOF'
 Forest Development OS Task
@@ -76,6 +153,25 @@ Deliverables:
 
 Stop Condition:
 Stop after the review and wait for human approval.
+EOF
+    ;;
+  status)
+    branch="$(git -C "$repository_root" branch --show-current)"
+    if [[ -z "$branch" ]]; then
+      branch="detached HEAD"
+    fi
+
+    if [[ -n "$(git -C "$repository_root" status --porcelain)" ]]; then
+      git_state="dirty"
+    else
+      git_state="clean"
+    fi
+
+    cat <<EOF
+Current repository: $repository_name
+Current git branch: $branch
+Git status: $git_state
+Current working directory: $PWD
 EOF
     ;;
   verify)
