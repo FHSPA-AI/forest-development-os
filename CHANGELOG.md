@@ -12,3 +12,4 @@ All notable changes to Forest Development OS will be documented here.
 - Chapter 2 scenario review for consistent rule behavior.
 - Two-zone knowledge governance with domain resolution, metadata, promotion, validation, and troubleshooting standards.
 - Pinned ECC v2.1.0 source audit, candidate catalog, risk register, and explicit non-installation boundary.
+- Six Forest-owned, non-activated engineering capability definitions with static scenario validation.
