@@ -17,6 +17,12 @@ This repository contains development rules, shared knowledge, agent and skill de
 - `docs/` contains status updates, roadmaps, and decision records.
 - `references/` stores supporting reference material that is appropriate to retain in this repository.
 
+Chapter 7 Forest BOS is currently a non-operational, Review Required business
+architecture package under
+[`knowledge/intake/review-required/forest-bos/Business/`](knowledge/intake/review-required/forest-bos/Business/README.md).
+It proposes the Service Department and Enterprise Intelligence without changing
+current authority or Runtime.
+
 ## Relationship to Forest-AI-OS
 
 Forest Development OS is a separate, standalone repository. It supports development of Forest-AI-OS by documenting how work should be performed, but it does not replace, embed, or automatically modify Forest-AI-OS. Application code and runtime configuration remain in Forest-AI-OS. Material may move between the repositories only through an explicit, reviewed process; ECC content is intentionally not copied in this version.
