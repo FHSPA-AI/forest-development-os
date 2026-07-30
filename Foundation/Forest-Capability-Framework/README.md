@@ -1,0 +1,93 @@
+# Forest Capability Framework (FECF)
+
+## Purpose
+
+Establish the documentation architecture for describing, governing, and
+tracing Forest capabilities without defining their complete business content
+or implementing Runtime behavior.
+
+FECF is the capability-focused part of Forest AI Foundation. It provides the
+stable chapter structure for separately approved, one-chapter-at-a-time work.
+Chapter 01 has been developed as a complete review draft and remains Review
+Required and Not Published.
+
+## Scope
+
+This framework contains the developed Chapter 01 capability taxonomy review
+draft and skeletons for registration, department ownership, lifecycle,
+governance, Runtime mapping, knowledge mapping, Foundation completion review,
+and future FECF architecture decision records.
+
+It is documentation only. It does not create or approve business capabilities,
+change the Forest Business Operating System (BOS), design new Runtime domains,
+implement Forest AI OS or Forest AI Runtime, create agents or Skills, publish
+knowledge, declare Foundation v1.0 complete, or grant production authority.
+
+## Definitions
+
+- **Forest Capability Framework (FECF):** The documentation structure that
+  connects approved business capabilities to accountable ownership,
+  governance, knowledge, and future technical mappings.
+- **Forest Charter:** The proposed constitutional layer that defines Forest's
+  enduring intent and boundaries. The current repository package remains
+  Review Required and Not Published.
+- **Forest BOS:** The business architecture that defines organization,
+  accountable ownership, capabilities, policies, and workflows. Its current
+  repository package remains Review Required and Not Published.
+- **Forest Development OS:** This repository and its engineering rules,
+  knowledge governance, documentation, review, and delivery practices.
+- **Forest AI OS:** The external application/system context that may consume
+  approved capability requirements; it is not implemented or modified here.
+- **Forest AI Runtime:** The external execution platform that may later realize
+  separately approved capability mappings; deployed state does not create
+  business authority.
+- **Chapter template:** A placeholder document awaiting a separately approved
+  task for substantive completion.
+
+## Structure
+
+| Chapter | Role |
+|---|---|
+| [01 — Capability Taxonomy](01-Capability-Taxonomy.md) | Complete review draft defining classification rules and boundaries; Review Required and Not Published |
+| [02 — Capability Registry](02-Capability-Registry.md) | Define the future canonical FECF registry contract |
+| [03 — Department Ownership Matrix](03-Department-Ownership-Matrix.md) | Map capabilities to accountable business ownership |
+| [04 — Capability Lifecycle](04-Capability-Lifecycle.md) | Define states and controlled transitions |
+| [05 — Capability Governance](05-Capability-Governance.md) | Define decision rights, reviews, and conformance controls |
+| [06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) | Trace approved capabilities to future Runtime responsibilities without implementation |
+| [07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md) | Trace capabilities to governed knowledge sources and lifecycle |
+| [08 — Foundation Completion Checklist](08-Foundation-Completion-Checklist.md) | Record evidence required before Foundation review, freeze, and v1.0 declaration |
+| [ADR](ADR/README.md) | Hold future FECF architecture decisions when separately required |
+
+The intended relationship is:
+
+```text
+Forest Charter
+→ Forest BOS
+→ FECF
+→ approved engineering architecture
+→ separately authorized Forest AI OS and Runtime implementation
+```
+
+Forest Development OS governs how FECF documentation is investigated,
+reviewed, verified, versioned, and changed. FECF does not replace any of these
+layers and does not elevate a draft source to Approved authority.
+
+## Section Placeholders
+
+- Framework status and authority metadata
+- FECF design principles and boundaries
+- Chapter dependency and reading order
+- Source-of-truth and conflict-resolution rules
+- Chapter completion and review records
+
+## TODO Items
+
+- [ ] Confirm the accountable FECF documentation owner.
+- [ ] Verify the authority status and authoritative locations of the Forest
+  Charter, Forest BOS, Forest AI OS, and Runtime Platform Architecture before
+  substantive chapter work.
+- [ ] Complete Chapters 02–08 only through separately approved,
+  one-chapter-at-a-time tasks.
+- [ ] Record proposed architecture changes in the Project Backlog rather than
+  expanding this sprint.
+- [ ] Obtain documentation and consistency review before Foundation review.
