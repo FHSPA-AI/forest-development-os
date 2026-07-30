@@ -606,7 +606,8 @@ review or grant approval.
   — mandatory chapter structure under the human approval for this sprint.
 - [FECF README](README.md) — chapter sequence and framework boundaries.
 - [Chapter 02 — Capability Registry](02-Capability-Registry.md) — downstream
-  skeleton; not modified or populated by Chapter 01.
+  complete review draft defining the registry architecture; not populated by
+  Chapter 01.
 - [Chapter 03 — Department Ownership Matrix](03-Department-Ownership-Matrix.md)
   — downstream ownership skeleton, separate from classification.
 - **Pending external reference — Forest Charter draft:** required for
