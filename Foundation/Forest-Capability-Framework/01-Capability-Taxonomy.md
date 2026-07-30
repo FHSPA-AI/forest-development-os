@@ -609,7 +609,8 @@ review or grant approval.
   complete review draft defining the registry architecture; not populated by
   Chapter 01.
 - [Chapter 03 — Department Ownership Matrix](03-Department-Ownership-Matrix.md)
-  — downstream ownership skeleton, separate from classification.
+  — complete ownership-architecture review draft, separate from
+  classification.
 - **Pending external reference — Forest Charter draft:** required for
   consistency review; no authoritative tracked repository location is
   currently available. The draft observed during Chapter 01 work remains

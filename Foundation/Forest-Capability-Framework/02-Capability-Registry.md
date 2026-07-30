@@ -128,7 +128,7 @@ This chapter does not:
 - declare a capability Approved, Active, operational, or production-ready;
 - reconcile existing draft BOS identifiers without a separately approved
   migration decision; or
-- begin Chapter 03.
+- populate or approve Chapter 03 ownership assignments.
 
 ## 7. Definitions
 
@@ -296,7 +296,7 @@ non-Approved.
 | Capability Domain | One canonical L1 domain | Exact Chapter 01 domain name | Classification only; not ownership |
 | Capability Level | Taxonomy depth | `L2` or `L3` | Chapter 01 classification |
 | Parent Capability ID | Canonical parent reference | Required `CAP-NNNNNN` for L3; `None` for L2 | Must reference an accepted record |
-| Business Owner Department | Accountable Department reference | Approved Department ID/reference, or `Unassigned — pending Chapter 03` | Registry does not assign ownership |
+| Business Owner Department | Accountable Department reference | Approved Department ID/reference, or `Unassigned — pending Approved Chapter 03 ownership` | Registry does not assign ownership |
 | Lifecycle Status | Governed capability state | Exact value from effective Chapter 04; until then `Not defined — pending Chapter 04` | Not record review, publication, implementation, or production status |
 | Dependencies | Directional required capability outcomes | Ordered list of canonical Capability IDs with rationale, or `None recorded` | Must not describe workflow or technical calls |
 | Related Capabilities | Typed Chapter 01 relationships | Relationship type plus canonical Capability ID, or `None recorded` | Does not duplicate parent or dependencies |
@@ -400,9 +400,9 @@ taxonomy:
 ### 10.6 Ownership and Lifecycle Fields
 
 Business Owner Department is mandatory as a field but may contain
-`Unassigned — pending Chapter 03` while the assignment lacks verified Approved
-authority. An unresolved owner blocks an Approved capability record and any
-claim of operational accountability.
+`Unassigned — pending Approved Chapter 03 ownership` while the assignment
+lacks verified Approved authority. An unresolved owner blocks an Approved
+capability record and any claim of operational accountability.
 
 The registry must record only a verified Department reference supplied by the
 applicable BOS and Chapter 03 authority. Department renaming, reorganization,
@@ -545,7 +545,7 @@ issued or reserved, and must not be copied into a canonical registry.
 | Capability Domain | Customer, Brand & Market |
 | Capability Level | L2 |
 | Parent Capability ID | None |
-| Business Owner Department | Unassigned — pending Chapter 03 |
+| Business Owner Department | Unassigned — pending Approved Chapter 03 ownership |
 | Lifecycle Status | Not defined — pending Chapter 04 |
 | Dependencies | None recorded |
 | Related Capabilities | `Enables → CAP-000002` — illustrative unresolved target |
@@ -571,7 +571,7 @@ issued or reserved, and must not be copied into a canonical registry.
 | Capability Domain | Customer, Brand & Market |
 | Capability Level | L3 |
 | Parent Capability ID | `CAP-000001` — illustrative parent only |
-| Business Owner Department | Unassigned — pending Chapter 03 |
+| Business Owner Department | Unassigned — pending Approved Chapter 03 ownership |
 | Lifecycle Status | Not defined — pending Chapter 04 |
 | Dependencies | `CAP-000001` — requires the illustrative Customer Insight outcome |
 | Related Capabilities | None recorded |
@@ -667,14 +667,15 @@ complete draft. The remaining questions block the affected downstream work.
 - [x] ID issuance, uniqueness, non-reuse, tombstones, and legacy reconciliation
   are explicit.
 - [x] Classification references Chapter 01 without duplicating its domains.
-- [x] Department ownership remains a referenced assignment for Chapter 03.
+- [x] Department ownership remains a referenced assignment governed by
+  Chapter 03.
 - [x] Lifecycle vocabulary and transitions remain deferred to Chapter 04.
 - [x] Policy, knowledge, and Runtime fields are reference only.
 - [x] Examples are representative, informative, and do not populate the
   registry.
 - [x] No Runtime, agent, policy, knowledge, integration, or deployment is
   implemented.
-- [x] Chapter 03 has not begun.
+- [x] No Chapter 03 ownership assignment is populated or approved here.
 
 ### Approval Review
 
@@ -702,7 +703,7 @@ Self-review and automated validation do not grant approval.
   capability meaning, domains, hierarchy, naming, and relationship types.
 - [FECF README](README.md) — framework sequence and boundaries.
 - [Chapter 03 — Department Ownership Matrix](03-Department-Ownership-Matrix.md)
-  — future ownership-reference authority; not begun by this chapter.
+  — complete ownership-architecture review draft; not an Approved assignment.
 - [Chapter 04 — Capability Lifecycle](04-Capability-Lifecycle.md) — future
   lifecycle vocabulary and transition authority.
 - [Chapter 06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) —
@@ -760,7 +761,7 @@ modified by this chapter.
 | Forest Charter | Applicable constitutional authority verified | Approval record, version, effective date, and scope | Constitutional conformance remains unresolved |
 | Forest BOS | Applicable capability, ownership, and registry authority verified | Approval record and conflict review | Ownership and legacy reconciliation remain unresolved |
 | Registry owner and issuer | Attributable human ownership and bounded delegation | Ownership and delegation records | Identifier issuance and Chapter approval stop |
-| Chapter 03 | Approved ownership mapping before Approved capability records | Department reference validation | Owner remains explicitly unassigned |
+| Chapter 03 | Approved ownership mapping before Approved capability records | Department reference validation | Owner remains explicitly unassigned until approval |
 | Chapter 04 | Approved lifecycle vocabulary before transition or activation | Status-value validation | Lifecycle Status remains explicitly undefined |
 | Chapters 06–07 | Approved mappings before Runtime or knowledge references are asserted | Reference validation | Fields remain `Not mapped` or `None identified` |
 
