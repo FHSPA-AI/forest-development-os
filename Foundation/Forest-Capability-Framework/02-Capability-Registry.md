@@ -711,7 +711,8 @@ Self-review and automated validation do not grant approval.
   complete Review Required and Not Published Runtime reference-mapping draft;
   no implementation authority.
 - [Chapter 07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md)
-  — future governed-knowledge reference mapping.
+  — complete Review Required and Not Published governed-knowledge
+  reference-mapping draft.
 - [Forest BOS Capability Registry draft](../../knowledge/intake/review-required/forest-bos/Business/Registry/Capability_Registry.md)
   — Review Required legacy registry source requiring later reconciliation.
 - [Forest BOS Capability Map draft](../../knowledge/intake/review-required/forest-bos/Business/Capabilities/Enterprise_Intelligence/Capability_Map.md)

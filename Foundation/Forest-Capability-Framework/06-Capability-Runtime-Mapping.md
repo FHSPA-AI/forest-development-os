@@ -148,7 +148,7 @@ This chapter does not:
 - modify capability identity, ownership, lifecycle, governance, policy, or
   knowledge;
 - treat a Runtime reference as evidence of implementation or operation; or
-- begin Chapter 07.
+- define or alter Chapter 07 knowledge mappings.
 
 ## 7. Definitions
 
@@ -860,7 +860,7 @@ blocks every actual effective mapping, not approval of this reference model.
 - [x] No Runtime, Runtime Platform, Runtime Architecture, domain, service, API,
   interface, data flow, implementation, deployment, or production behavior is
   defined.
-- [x] Chapter 07 has not begun.
+- [x] Chapter 07 remained separately scoped and was not modified by Chapter 06.
 
 ### Approval Review
 
@@ -898,7 +898,8 @@ human review.
   decisions, reviews, versions, audits, exceptions, and boundary controls.
 - [FECF README](README.md) — framework sequence and boundaries.
 - [Chapter 07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md)
-  — future knowledge mapping; not begun or authorized here.
+  — complete Review Required and Not Published knowledge-mapping draft; no
+  knowledge mapping or implementation is authorized here.
 - [Forest Charter draft](../../knowledge/intake/review-required/forest-charter/Forest_Charter.md)
   — Review Required constitutional consistency source; not promoted by this
   chapter.

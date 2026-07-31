@@ -816,7 +816,8 @@ human review.
   complete Review Required and Not Published Runtime responsibility-mapping
   draft; separate from capability state.
 - [Chapter 07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md)
-  — future knowledge mapping; separate from capability state.
+  — complete Review Required and Not Published knowledge-mapping draft;
+  separate from capability state.
 - [Forest Charter draft](../../knowledge/intake/review-required/forest-charter/Forest_Charter.md)
   — Review Required constitutional consistency source; not promoted by this
   chapter.
