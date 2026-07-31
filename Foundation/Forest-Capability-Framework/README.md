@@ -74,6 +74,14 @@ Forest Development OS governs how FECF documentation is investigated,
 reviewed, verified, versioned, and changed. FECF does not replace any of these
 layers and does not elevate a draft source to Approved authority.
 
+## Foundation Review and Freeze Record
+
+The formal record of the approved Forest AI Foundation Review and Foundation
+Freeze is maintained in
+[Forest AI Foundation v1.0 — Review and Freeze Record](../Forest-AI-Foundation-v1.0-Review-and-Freeze.md).
+The record preserves the separate status of Foundation v1.0 completion and Git
+tag creation.
+
 ## Section Placeholders
 
 - Framework status and authority metadata
