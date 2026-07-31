@@ -923,8 +923,9 @@ authority, or authorize any technical action.
   technical authority are approved.
 - Governance measures may be proposed later, provided metrics do not become
   authority, conceal risk, or reward approval speed over review quality.
-- Chapter 06 may use approved capability decisions as mapping inputs but must
-  define its own Runtime boundary and receive separate authorization.
+- The complete Chapter 06 review draft uses approved capability decisions as
+  mapping inputs, defines its own Runtime boundary, and requires separate
+  authorization for effective mappings.
 
 These items belong in the Project Backlog when a backlog record is authorized.
 They are not part of Chapter 05 completion.
@@ -1029,7 +1030,8 @@ human review.
   lifecycle states, criteria, evidence, reassessment, and governance handoff.
 - [FECF README](README.md) — framework sequence and boundaries.
 - [Chapter 06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) —
-  future Runtime responsibility mapping; not begun or authorized here.
+  complete Review Required and Not Published Runtime responsibility-mapping
+  draft; no mapping or implementation is authorized here.
 - [Forest Charter draft](../../knowledge/intake/review-required/forest-charter/Forest_Charter.md)
   — Review Required constitutional consistency source; not promoted by this
   chapter.

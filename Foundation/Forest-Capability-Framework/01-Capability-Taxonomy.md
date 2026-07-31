@@ -662,8 +662,8 @@ under Engineering Governance.
 | Forest Charter | Applicable authority status and boundaries verified | Approval record, version, effective date, scope | Constitutional conformance remains unresolved |
 | Forest BOS | Applicable business meanings and capability boundaries verified | Approval record and conflict review | Taxonomy cannot be finally approved |
 | Forest Development OS rules | Current repository controls applied | Direct repository review | Engineering review is incomplete |
-| Forest AI OS and Forest AI Runtime architecture | Required only for later mapping consistency | Verify authoritative source before Chapter 06 | No Chapter 01 classification effect; later mapping blocks |
-| Runtime Platform Architecture | Required only for later mapping consistency | Verify authoritative source before Chapter 06 | No Chapter 01 classification effect; later mapping blocks |
+| Forest AI OS and Forest AI Runtime architecture | Required only for mapping consistency | Verify authoritative source before an effective Chapter 06 mapping | No Chapter 01 classification effect; effective mapping blocks |
+| Runtime Platform Architecture | Required only for mapping consistency | Verify authoritative source before an effective Chapter 06 mapping | No Chapter 01 classification effect; effective mapping blocks |
 
 Chapter 01 has no dependency on a model, agent, application, service,
 infrastructure component, database, or deployment.

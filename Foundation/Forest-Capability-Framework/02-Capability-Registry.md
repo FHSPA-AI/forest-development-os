@@ -455,10 +455,11 @@ Runtime reference ≠ behavior assignment, implementation, deployment, or
 production authority
 ```
 
-Related Runtime must remain `Not mapped` until Chapter 06 and separately
-approved architecture supply a valid reference. A deployment name, service,
-agent, model, tool, API, database, or integration must not be inserted as a
-substitute.
+Related Runtime must remain `Not mapped` unless an effective Chapter 06 mapping
+and separately approved architecture supply a valid reference. `Not
+applicable` with rationale remains valid when no Runtime mapping is required. A
+deployment name, service, agent, model, tool, API, database, or integration
+must not be inserted as a substitute.
 
 ### 10.9 Record Change and History
 
@@ -595,7 +596,7 @@ issued or reserved, and must not be copied into a canonical registry.
 | Reassign retired `CAP-000042` | Violates permanent non-reuse | Preserve tombstone; issue the next valid unused ID after review |
 | “CRM Administration” capability | Technology-specific rather than an enduring business ability | Reclassify or route to implementation documentation |
 | Owner `Marketing` without authority reference | Registry would be assigning ownership | Use the verified Department reference or unresolved value |
-| Runtime `Customer API` | Embeds an implementation label without approved mapping | Use `Not mapped` pending Chapter 06 |
+| Runtime `Customer API` | Embeds an implementation label without approved mapping | Use `Not mapped` pending an effective Chapter 06 mapping |
 | Blank Dependencies | Required field is empty | Use canonical references or `None recorded` |
 
 ## 12. Future Considerations
@@ -707,7 +708,8 @@ Self-review and automated validation do not grant approval.
 - [Chapter 04 — Capability Lifecycle](04-Capability-Lifecycle.md) — future
   lifecycle vocabulary and transition authority.
 - [Chapter 06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) —
-  future Runtime reference mapping; no implementation authority.
+  complete Review Required and Not Published Runtime reference-mapping draft;
+  no implementation authority.
 - [Chapter 07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md)
   — future governed-knowledge reference mapping.
 - [Forest BOS Capability Registry draft](../../knowledge/intake/review-required/forest-bos/Business/Registry/Capability_Registry.md)

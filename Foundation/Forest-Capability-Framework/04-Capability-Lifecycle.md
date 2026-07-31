@@ -813,7 +813,8 @@ human review.
   Review Required and Not Published draft defining the authority, decision,
   review, change, and exception model without redefining lifecycle semantics.
 - [Chapter 06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) —
-  future Runtime responsibility mapping; separate from capability state.
+  complete Review Required and Not Published Runtime responsibility-mapping
+  draft; separate from capability state.
 - [Chapter 07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md)
   — future knowledge mapping; separate from capability state.
 - [Forest Charter draft](../../knowledge/intake/review-required/forest-charter/Forest_Charter.md)
