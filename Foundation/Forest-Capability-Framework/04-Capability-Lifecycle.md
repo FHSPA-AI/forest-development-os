@@ -608,11 +608,11 @@ material identity change may require a new capability proposal and Chapter 02
 identity review rather than regression of the existing Capability ID.
 Retirement remains terminal.
 
-This section defines semantic reassessment and regression only. Chapter 05
-must define the authority, decisions, controls, exceptions, and records for
-changing a state. Runtime degradation or technical rollback does not
-automatically determine capability regression; its capability impact must be
-evaluated.
+This section defines semantic reassessment and regression only. The complete
+Chapter 05 review draft defines the authority, decisions, controls, exceptions,
+and records for changing a state. Runtime degradation or technical rollback
+does not automatically determine capability regression; its capability impact
+must be evaluated.
 
 ### 10.12 Lifecycle Invariants and Validation Contract
 
@@ -704,8 +704,9 @@ create registry entries, state changes, or authority.
 | Expected content | Deferred item, trigger, constraint, and backlog disposition. |
 | Must not include | Governance rules, current requirements, implementation plans, or implied approval. |
 
-- Chapter 05 may define governance for state decisions, review, exceptions,
-  reassessment, and retirement without changing the semantics in this chapter.
+- The complete Chapter 05 review draft defines governance for state decisions,
+  review, exceptions, reassessment, and retirement without changing the
+  semantics in this chapter.
 - A machine-readable lifecycle-event schema or automated validation may be
   considered only after the human-readable model and registry integration are
   approved.
@@ -808,8 +809,9 @@ human review.
 - [Chapter 03 — Department Ownership Matrix](03-Department-Ownership-Matrix.md)
   — ownership architecture, explicitly separate from capability lifecycle.
 - [FECF README](README.md) — framework sequence and boundaries.
-- [Chapter 05 — Capability Governance](05-Capability-Governance.md) — future
-  authority, decision, review, change, and exception model; not defined here.
+- [Chapter 05 — Capability Governance](05-Capability-Governance.md) — complete
+  Review Required and Not Published draft defining the authority, decision,
+  review, change, and exception model without redefining lifecycle semantics.
 - [Chapter 06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) —
   future Runtime responsibility mapping; separate from capability state.
 - [Chapter 07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md)

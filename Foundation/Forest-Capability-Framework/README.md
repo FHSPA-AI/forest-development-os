@@ -8,16 +8,16 @@ or implementing Runtime behavior.
 
 FECF is the capability-focused part of Forest AI Foundation. It provides the
 stable chapter structure for separately approved, one-chapter-at-a-time work.
-Chapters 01–03 have been developed as complete review drafts and remain Review
+Chapters 01–05 have been developed as complete review drafts and remain Review
 Required and Not Published.
 
 ## Scope
 
 This framework contains developed review drafts for the Chapter 01 capability
-taxonomy, Chapter 02 capability registry architecture, and Chapter 03
-Department ownership architecture, plus skeletons for lifecycle, governance,
-Runtime mapping, knowledge mapping, Foundation completion review, and future
-FECF architecture decision records.
+taxonomy, Chapter 02 capability registry architecture, Chapter 03 Department
+ownership architecture, Chapter 04 capability lifecycle, and Chapter 05
+capability governance, plus skeletons for Runtime mapping, knowledge mapping,
+Foundation completion review, and future FECF architecture decision records.
 
 It is documentation only. It does not create or approve business capabilities,
 change the Forest Business Operating System (BOS), design new Runtime domains,
@@ -52,8 +52,8 @@ knowledge, declare Foundation v1.0 complete, or grant production authority.
 | [01 — Capability Taxonomy](01-Capability-Taxonomy.md) | Complete review draft defining classification rules and boundaries; Review Required and Not Published |
 | [02 — Capability Registry](02-Capability-Registry.md) | Complete review draft defining the canonical registry model; Review Required and Not Published |
 | [03 — Department Ownership Matrix](03-Department-Ownership-Matrix.md) | Complete review draft defining one Primary Owner and bounded support; Review Required and Not Published |
-| [04 — Capability Lifecycle](04-Capability-Lifecycle.md) | Define states and controlled transitions |
-| [05 — Capability Governance](05-Capability-Governance.md) | Define decision rights, reviews, and conformance controls |
+| [04 — Capability Lifecycle](04-Capability-Lifecycle.md) | Complete review draft defining capability states and semantic transition boundaries; Review Required and Not Published |
+| [05 — Capability Governance](05-Capability-Governance.md) | Complete review draft defining decision rights, reviews, versions, audits, exceptions, and governance boundaries; Review Required and Not Published |
 | [06 — Capability Runtime Mapping](06-Capability-Runtime-Mapping.md) | Trace approved capabilities to future Runtime responsibilities without implementation |
 | [07 — Capability Knowledge Mapping](07-Capability-Knowledge-Mapping.md) | Trace capabilities to governed knowledge sources and lifecycle |
 | [08 — Foundation Completion Checklist](08-Foundation-Completion-Checklist.md) | Record evidence required before Foundation review, freeze, and v1.0 declaration |
@@ -87,7 +87,7 @@ layers and does not elevate a draft source to Approved authority.
 - [ ] Verify the authority status and authoritative locations of the Forest
   Charter, Forest BOS, Forest AI OS, and Runtime Platform Architecture before
   substantive chapter work.
-- [ ] Complete Chapters 04–08 only through separately approved,
+- [ ] Complete Chapters 06–08 only through separately approved,
   one-chapter-at-a-time tasks.
 - [ ] Record proposed architecture changes in the Project Backlog rather than
   expanding this sprint.
