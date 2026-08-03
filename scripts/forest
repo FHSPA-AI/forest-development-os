@@ -3,7 +3,7 @@ set -euo pipefail
 
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 repository_root="$(cd "$script_dir/.." && pwd)"
-repository_name="$(basename "$repository_root")"
+repository_name="Forest-Development-OS"
 
 usage() {
   cat <<'EOF'
