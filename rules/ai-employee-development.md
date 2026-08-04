@@ -27,7 +27,7 @@ Employee candidate packages before submitting them to the Human Owner for a
 decision. It governs candidate documentation and design review only.
 
 `Mandatory Development Rule` identifies the intended document type. The
-current `READY_FOR_HUMAN_REVIEW` file is non-operational review material and
+current `APPROVED` file is non-operational review material and
 MUST NOT be treated as approved authority unless the approval requirements in
 `rules/authority.md` are separately satisfied and recorded.
 
@@ -375,7 +375,7 @@ interpret around the conflict or continue on implied authority.
 
 Work on this rule may end only as `READY_FOR_HUMAN_REVIEW`,
 `REVISION_REQUIRED`, or `BLOCKED`. The rule itself is currently
-`READY_FOR_HUMAN_REVIEW`.
+`APPROVED`.
 
 Only the Human Owner MAY record approval. Stage 0 template work MUST NOT begin
 until this rule has passed Human Review and a separate task has been authorized.
