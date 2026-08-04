@@ -8,7 +8,17 @@
 
 **Version:** v1.0
 
-**Status:** READY_FOR_HUMAN_REVIEW
+**Status:** FROZEN
+
+**Human Owner Decision:** APPROVED
+
+**Stage 0 Status:** COMPLETE
+
+**Foundation Name:** Forest Development OS Foundation
+
+**Foundation Version:** v1.0
+
+**Foundation Status:** FROZEN
 
 **Owner:** Human Owner / Forest House SPA CEO
 
@@ -16,7 +26,9 @@
 
 **Foundation Baseline Branch:** `codex/ai-employee-development-stage-0`
 
-**Foundation Baseline Commit:** `f8af6a64d5c76912993ff819103a802fa5a6210b`
+**Foundation Content Baseline Commit:** `f8af6a64d5c76912993ff819103a802fa5a6210b`
+
+**Foundation Completion Declaration Candidate Commit:** `08bc349d1599dbc1850aae7b2a64c9ddbef433f9`
 
 **Declaration Date:** `2026-08-03`
 
@@ -34,9 +46,8 @@ version, integrity, relationship, and commit history of the approved development
 rule and Candidate Package artifact set.
 
 This document is not an AI Employee template, is not reusable, and is not part
-of an AI Employee Candidate Package. Its `READY_FOR_HUMAN_REVIEW` status does
-not declare Stage 0 complete or activate the Foundation Freeze. Those decisions
-belong exclusively to the Human Owner.
+of an AI Employee Candidate Package. The Human Owner has approved this
+declaration, declared Stage 0 complete, and activated the Foundation Freeze.
 
 ## 3. Foundation Scope
 
@@ -167,13 +178,14 @@ Production Work:
 NOT AUTHORIZED AND NOT PERFORMED
 ```
 
-This governance status supports Human review of the declaration. It is not
-self-approval and does not independently change Stage 0 status.
+This governance status supported Human review of the declaration. The Human
+Owner decision recorded in Section 15, not this technical status summary,
+declares Stage 0 complete and activates the Foundation Freeze.
 
 ## 9. Foundation Freeze Statement
 
-The following Foundation Freeze Statement becomes effective only if the Human
-Owner approves this declaration and its exact Foundation baseline:
+The following Foundation Freeze Statement is effective because the Human Owner
+approved this declaration and its exact Foundation content baseline:
 
 ```text
 Stage 0 Foundation
@@ -230,9 +242,10 @@ The Foundation prohibits:
 - treating technical capability, tool availability, test success, or historical approval as current authority; and
 - modifying or deleting historical Foundation evidence to conceal a change or failure.
 
-No approval of this declaration grants Git push, merge, rebase, tag, release,
-Runtime, deployment, production, tool, data, source, storage, retention, or
-communication authority.
+No approval of this declaration grants Git push, merge to `main`, rebase, tag,
+release, Layer 2 testing, Layer 3 Runtime, deployment, production, Node-01,
+Docker, NAS, database, tool, real-data, source, storage, retention, external
+system, or communication authority.
 
 ## 12. Stage 1 Entry Conditions
 
@@ -285,8 +298,11 @@ This declaration records:
 Foundation Version:
 v1.0
 
-Foundation Baseline Commit:
+Foundation Content Baseline Commit:
 f8af6a64d5c76912993ff819103a802fa5a6210b
+
+Foundation Completion Declaration Candidate Commit:
+08bc349d1599dbc1850aae7b2a64c9ddbef433f9
 
 Candidate Package Definition:
 Eight approved artifacts
@@ -295,7 +311,7 @@ Declaration Candidate Date:
 2026-08-03
 
 Declaration Status:
-READY_FOR_HUMAN_REVIEW
+FROZEN
 ```
 
 Historical approval and status apply only to the exact versions, hashes,
@@ -306,34 +322,34 @@ to a revised Foundation, candidate, Runtime, deployment, or production state.
 
 ```text
 Decision:
-<Human Owner Decision>
+APPROVED
 
 Decision Scope:
 Forest Development OS Stage 0 Foundation Completion Declaration v1.0 only
 
 Decision By:
-<Human Owner / Forest House SPA CEO>
+Human Owner / Forest House SPA CEO
 
 Decision Date:
-<YYYY-MM-DD>
+2026-08-03
 
 Evidence Reviewed:
-<Foundation baseline, development rule, artifact inventory, hashes, commit history, and validation evidence>
+Foundation content baseline, development rule, eight-artifact inventory, recorded hashes, commit history, and validation evidence
 
 Conditions or Required Revisions:
-<Conditions, revisions, or Not applicable with reason>
+Not applicable.
 
 Foundation Freeze Effective:
-<Yes or No>
+YES
 
 Stage 0 Completion Declared:
-<Yes or No>
+YES
 
 Stage 1 Authorization:
-Not granted by this declaration
+NOT GRANTED
 
 Next Authorized Action:
-<Exact action or None>
+Stage 0F read-only Foundation Integration Precheck only, subject to separate Human Owner authorization.
 ```
 
 Only the Human Owner may approve this declaration, activate the Foundation
@@ -344,6 +360,7 @@ Freeze, or declare Stage 0 complete.
 | Revision | Version | Date | Author | Change Summary | Decision Reference | Previous Status |
 |---|---|---|---|---|---|---|
 | `REV-001` | `v1.0` | `2026-08-03` | `Codex under Human Owner authorization` | `Initial Stage 0 Foundation Completion Declaration candidate` | `Pending Human Owner review` | `Not applicable — initial record` |
+| `REV-002` | `v1.0` | `2026-08-03` | `Codex under Human Owner authorization` | `Recorded the completed Human Owner approval, Stage 0 completion, and effective Foundation Freeze` | `Human Owner Decision: APPROVED` | `READY_FOR_HUMAN_REVIEW` |
 
 After Human approval, this record MUST NOT be silently overwritten. Any
 correction or change requires the controlled Stage 0.x process, attributable
