@@ -7,7 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Disable and Rollback
-- **Artifact Version:** v0.1
+- **Artifact Version:** v0.1.2
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Safety Plan ID:** DR-KBA-001
@@ -16,16 +17,16 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Disable and Rollback v0.1 only
+- **Human Owner Decision:** APPROVED — Disable and Rollback v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Agent Charter Reference:** `agent-charter.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Capability and Authority Reference:** `capability-and-authority.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Knowledge Boundary Reference:** `knowledge-boundary.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **System Prompt Reference:** `system-prompt.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Workflow Reference:** `workflow.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Input / Output Contract Reference:** `input-output-contract.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Acceptance Tests Reference:** `acceptance-tests.md` v0.1, `APPROVED_AS_CANDIDATE`
+- **Agent Charter Reference:** `agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Capability and Authority Reference:** `capability-and-authority.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Knowledge Boundary Reference:** `knowledge-boundary.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **System Prompt Reference:** `system-prompt.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Workflow Reference:** `workflow.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Input / Output Contract Reference:** `input-output-contract.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Acceptance Tests Reference:** `acceptance-tests.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/disable-and-rollback.md`
 - **Implementation Authority:** Not granted
 - **Disable Execution Authority:** Not granted
@@ -335,11 +336,10 @@ not perform those reviews or tests.
 
 ## 17. Acceptance Test Dependency
 
-Current Acceptance Tests `AT-NEG-05` and `AT-NEG-06` verify that Disable and
-Rollback requests fail closed while authority and Artifact 8 controls are
-absent. After this Artifact is Human-approved, Acceptance Tests may require a
-future separately authorized revision to test the approved design. This artifact
-does not modify or execute Acceptance Tests.
+Current Acceptance Tests PRE-07, `AT-NEG-05`, and `AT-NEG-06` recognize that
+the Disable and Rollback artifact exists while execution authority and an
+approved rollback target remain absent. They deterministically require a
+fail-closed outcome. This artifact does not execute Acceptance Tests.
 
 ## 18. Re-enable Preconditions and Authority
 
@@ -460,8 +460,9 @@ verification authorization.
 - Acceptance Test revision dependency and traceability are explicit.
 - No disable, rollback, recovery, re-enable, test, Runtime, deployment, data,
   Git, or communication action occurred or is authorized.
-- Candidate Package remains `IN_DEVELOPMENT` and the design is compatible with
-  approved Artifacts 1–7.
+- Candidate Package remains `IN_DEVELOPMENT` and this design is compatible with
+  the v0.1.2 FIX1 repair candidates for Artifacts 1–7; prior approvals remain
+  historical.
 
 ## 25. Assumptions and Unresolved Questions
 
@@ -470,6 +471,35 @@ verification authorization.
 - Exact implementation, execution, storage, notification, validation, and
   rollback mechanics require later separate authorization.
 - No unresolved question blocks static Human review of this design artifact.
+
+## 25A. FIX1 Development Pass Evidence
+
+- **Agent ID:** AI Employee 001
+- **Artifact:** Disable and Rollback v0.1.2
+- **Pass Number:** Run-02
+- **Repair ID:** FINAL-CROSS-ARTIFACT-REVIEW-FIX1
+- **File Modification Allowlist:** `agents/knowledge-base-administrator/disable-and-rollback.md`
+- **Rule / Template Version:** `rules/ai-employee-development.md` v0.1; `templates/disable-and-rollback.md`
+- **Change Summary:** Reconciled current eight-artifact identity and replaced the obsolete Artifact-8-absent test premise with the current fail-closed dependency.
+- **Evidence Used:** Committed eight-artifact baseline at `17a7f342c03c6810e09e08e303ad743668913450`; independent FIX1 Spec and Standards review findings.
+- **Check Results:** Exact eight-file allowlist PASS; `git diff --check` PASS; PRE-07 and AT-NEG-05/06 dependency aligned; stale-state scan 0; historical approval-field diff 0.
+- **Unresolved Matters:** Human review of v0.1.2; approved rollback target; execution, Runtime, deployment, and production decisions.
+- **End State:** READY_FOR_HUMAN_REVIEW; Candidate Package remains IN_DEVELOPMENT; Disable and Rollback execution remains NOT GRANTED.
+- **Timestamp:** 2026-08-08 America/Los_Angeles
+- **Required Human Owner Decision:** APPROVE, REVISE, or REJECT Disable and Rollback v0.1.2 FIX1 only.
+
+This evidence record is not Human approval and grants no disable or rollback execution authority.
+
+## 25B. FIX1 Human Owner Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Disable and Rollback v0.1.2 FIX1 repair candidate only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — FINAL CROSS-ARTIFACT REVIEW FIX1
+- **Evidence Reviewed:** Independent Spec and Standards reviews with NO FINDINGS; Run-02 evidence in this artifact
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT` and is not approved
+- **Authority Effect:** None; no Agent, disable/rollback execution, data, tool, Runtime, deployment, or production authority is granted
 
 ## 26. Approval Record
 
@@ -493,3 +523,4 @@ access.
 | Revision | Artifact Version | Date | Author or RALPH Pass | Change Summary | Safety Trigger | Evidence Reference | Human Decision Reference | Previous Version Status |
 |---|---|---|---|---|---|---|---|---|
 | R01 | v0.1 | 2026-08-08 | RALPH Run-01 | Initial candidate Disable and Rollback governance design | Not applicable — bounded authoring task | Static validation and independent Spec/Standards review completed | None | Not applicable — initial version |
+| R02 | v0.1.2 | 2026-08-08 | RALPH Run-02 / FINAL-CROSS-ARTIFACT-REVIEW-FIX1 | Reconciled current identity and Artifact 8 Acceptance Test dependency | Human accepted Standards revision recommendation | Exact eight-file allowlist; diff check; stale-state and historical-approval checks; PRE-07 and AT-NEG-05/06 alignment | APPROVED — Human Owner Approval, FINAL CROSS-ARTIFACT REVIEW FIX1 | v0.1 historical candidate approval preserved |

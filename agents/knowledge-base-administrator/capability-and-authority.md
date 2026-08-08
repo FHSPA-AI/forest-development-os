@@ -7,8 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Capability and Authority
-- **Artifact Version:** v0.1.1
-- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
+- **Artifact Version:** v0.1.2
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Owner:** Human Owner / Forest House SPA CEO
@@ -16,18 +16,18 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-07
 - **Last Reviewed Date:** 2026-08-07
-- **Human Owner Decision:** APPROVED — Capability and Authority v0.1.1 C1 status-consistency repair only
+- **Human Owner Decision:** APPROVED — Capability and Authority v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/capability-and-authority.md`
 - **Implementation Authority:** Not granted
 - **Deployment Authority:** Not granted
 
 This artifact defines candidate design intent only. All eight required artifacts
-now exist and have individual candidate-level approval records. The complete
-package remains `IN_DEVELOPMENT` pending Artifact 8 exact commit and final
-cross-artifact and governance review.
+are committed and retain their historical candidate-level approval records.
+This v0.1.2 repair candidate is individually approved. The complete package
+remains `IN_DEVELOPMENT` and is not approved.
 
 ## 2. Capability Model
 
@@ -363,8 +363,8 @@ This artifact is complete for Human review when:
   granted;
 - unknown or conflicting authority results in `STOP / ESCALATE`;
 - the current 54 candidates remain untouched and `Review Required / PENDING`;
-- the design remains compatible with the Agent Charter v0.1.1 C1 repair
-  candidate; its prior v0.1 approval record remains historical;
+- the design remains compatible with the Agent Charter v0.1.2 FIX1 repair
+  candidate; prior approval records remain historical;
 - every state-changing action remains subject to separate authorization; and
 - the package remains `IN_DEVELOPMENT` until all eight artifacts and gates are
   complete.
@@ -375,12 +375,41 @@ This artifact is complete for Human review when:
 - Any future source, data class, tool, workflow, or system access requires
   separate definition and authorization.
 - The Knowledge Boundary, System Prompt, Workflow, Input/Output Contract,
-  Acceptance Tests, and Disable and Rollback artifacts now exist and have
-  individual candidate-level approval records; this does not approve the
-  complete package.
+  Acceptance Tests, and Disable and Rollback artifacts exist as individually
+  approved v0.1.2 FIX1 repair candidates; prior approvals remain historical and do
+  not approve the complete package.
 - No future implementation or Runtime architecture is selected by this artifact.
 - Human review availability is assumed; absence of an authorized reviewer is a
   blocking condition.
+
+## 20B. FIX1 Development Pass Evidence
+
+- **Agent ID:** AI Employee 001
+- **Artifact:** Capability and Authority v0.1.2
+- **Pass Number:** Run-02
+- **Repair ID:** FINAL-CROSS-ARTIFACT-REVIEW-FIX1
+- **File Modification Allowlist:** `agents/knowledge-base-administrator/capability-and-authority.md`
+- **Rule / Template Version:** `rules/ai-employee-development.md` v0.1; `templates/capability-and-authority.md`
+- **Change Summary:** Reconciled current version, review status, package state, and cross-artifact references without expanding any capability or authority.
+- **Evidence Used:** Committed eight-artifact baseline at `17a7f342c03c6810e09e08e303ad743668913450`; independent FIX1 Spec and Standards review findings.
+- **Check Results:** Exact eight-file allowlist PASS; `git diff --check` PASS; stale-state scan 0; placeholder scan 0; historical approval-field diff 0.
+- **Unresolved Matters:** Human review of v0.1.2; complete package approval; all access, implementation, Runtime, deployment, and production decisions.
+- **End State:** READY_FOR_HUMAN_REVIEW; Candidate Package remains IN_DEVELOPMENT.
+- **Timestamp:** 2026-08-08 America/Los_Angeles
+- **Required Human Owner Decision:** APPROVE, REVISE, or REJECT Capability and Authority v0.1.2 FIX1 only.
+
+This evidence record is not Human approval and grants no authority.
+
+## 20C. FIX1 Human Owner Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Capability and Authority v0.1.2 FIX1 repair candidate only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — FINAL CROSS-ARTIFACT REVIEW FIX1
+- **Evidence Reviewed:** Independent Spec and Standards reviews with NO FINDINGS; Run-02 evidence in this artifact
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT` and is not approved
+- **Authority Effect:** None; no Agent, data, tool, Runtime, deployment, or production authority is granted
 
 ## 20A. C1 Status-Consistency Repair Approval Record
 

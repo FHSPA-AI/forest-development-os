@@ -7,8 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Knowledge Boundary
-- **Artifact Version:** v0.1.1
-- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
+- **Artifact Version:** v0.1.2
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Owner:** Human Owner / Forest House SPA CEO
@@ -16,19 +16,19 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-07
 - **Last Reviewed Date:** 2026-08-07
-- **Human Owner Decision:** APPROVED — Knowledge Boundary v0.1.1 C1 status-consistency repair only
+- **Human Owner Decision:** APPROVED — Knowledge Boundary v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/knowledge-boundary.md`
 - **Implementation Authority:** Not granted
 - **Deployment Authority:** Not granted
 
 This artifact defines candidate knowledge design only. All eight required
-artifacts now exist and have individual candidate-level approval records. The
-complete package remains `IN_DEVELOPMENT` pending Artifact 8 exact commit and
-final cross-artifact and governance review.
+artifacts are committed and retain their historical candidate-level approval
+records. This v0.1.2 repair candidate is individually approved; the complete
+package remains `IN_DEVELOPMENT` and is not approved.
 
 ## 2. Knowledge Purpose and Default Rule
 
@@ -424,8 +424,8 @@ This artifact is complete for Human review when:
 - model knowledge cannot create Forest authority;
 - no actual source, data, tool, storage, or Runtime access is granted; and
 - the design remains compatible with the Agent Charter and Capability and
-  Authority v0.1.1 C1 repair candidates; their prior v0.1 approval records
-  remain historical.
+  Authority v0.1.2 FIX1 repair candidates; prior approval records remain
+  historical.
 
 ## 25. Assumptions and Unresolved Questions
 
@@ -436,8 +436,37 @@ This artifact is complete for Human review when:
 - Future sensitive-data needs, if any, require separate privacy, security, and
   Human review.
 - System Prompt, Workflow, Input/Output Contract, Acceptance Tests, and Disable
-  and Rollback now exist and have individual candidate-level approval records;
-  this does not approve the complete package.
+  and Rollback exist as individually approved v0.1.2 FIX1 repair candidates; prior
+  approvals remain historical and do not approve the complete package.
+
+## 26B. FIX1 Development Pass Evidence
+
+- **Agent ID:** AI Employee 001
+- **Artifact:** Knowledge Boundary v0.1.2
+- **Pass Number:** Run-02
+- **Repair ID:** FINAL-CROSS-ARTIFACT-REVIEW-FIX1
+- **File Modification Allowlist:** `agents/knowledge-base-administrator/knowledge-boundary.md`
+- **Rule / Template Version:** `rules/ai-employee-development.md` v0.1; `templates/knowledge-boundary.md`
+- **Change Summary:** Reconciled current version, review status, and cross-artifact references without approving a source or changing knowledge boundaries.
+- **Evidence Used:** Committed eight-artifact baseline at `17a7f342c03c6810e09e08e303ad743668913450`; independent FIX1 Spec and Standards review findings.
+- **Check Results:** Exact eight-file allowlist PASS; `git diff --check` PASS; stale-state scan 0; placeholder scan 0; historical approval-field diff 0.
+- **Unresolved Matters:** Human review of v0.1.2; complete package approval; approved-source and Agent-access decisions.
+- **End State:** READY_FOR_HUMAN_REVIEW; Candidate Package remains IN_DEVELOPMENT.
+- **Timestamp:** 2026-08-08 America/Los_Angeles
+- **Required Human Owner Decision:** APPROVE, REVISE, or REJECT Knowledge Boundary v0.1.2 FIX1 only.
+
+This evidence record is not Human approval and grants no source or data access.
+
+## 26C. FIX1 Human Owner Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Knowledge Boundary v0.1.2 FIX1 repair candidate only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — FINAL CROSS-ARTIFACT REVIEW FIX1
+- **Evidence Reviewed:** Independent Spec and Standards reviews with NO FINDINGS; Run-02 evidence in this artifact
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT` and is not approved
+- **Authority Effect:** None; no Agent, data, tool, Runtime, deployment, or production authority is granted
 
 ## 26A. C1 Status-Consistency Repair Approval Record
 

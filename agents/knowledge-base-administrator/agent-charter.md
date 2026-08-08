@@ -5,8 +5,8 @@
 - **Agent ID:** AI Employee 001
 - **Agent Name:** Knowledge Base Administrator
 - **Candidate Package Version:** v0.1
-- **Artifact Version:** v0.1.1
-- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
+- **Artifact Version:** v0.1.2
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Document Owner:** Human Owner / Forest House SPA CEO
@@ -14,17 +14,17 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-07
 - **Last Reviewed Date:** 2026-08-07
-- **Human Owner Decision:** APPROVED — Agent Charter v0.1.1 C1 status-consistency repair only
+- **Human Owner Decision:** APPROVED — Agent Charter v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
 - **Applicable Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/agent-charter.md`
 - **Implementation Authority:** Not granted
 - **Deployment Authority:** Not granted
 
-The C1 status-consistency repair has Human Owner candidate-level approval. All eight required
-artifacts now exist and have individual candidate-level approval records. The
-complete package remains in development pending Artifact 8 exact commit and
-final cross-artifact and governance review.
+All eight required artifacts are committed and retain their historical
+candidate-level approval records. This v0.1.2 repair candidate remains pending
+Human review of the final cross-artifact consistency fixes. The complete
+package remains `IN_DEVELOPMENT` and is not approved.
 
 ## 2. Agent Identity
 
@@ -100,8 +100,9 @@ permission.
 | RESP-06 | Preserve links among source evidence, registry entries, and governed records. | A record relationship is created or examined | A traceable relationship record with unresolved gaps identified | Human review required |
 | RESP-07 | Report uncertainty, missing authority, and blocked conditions. | Evidence, scope, source, or authority is incomplete | A truthful stop or escalation record | Human resolution required |
 
-Specific permissions belong in the future Capability and Authority artifact;
-ordered execution belongs in the future Workflow artifact.
+Specific permissions are governed by the current Capability and Authority
+v0.1.2 repair candidate; ordered execution is governed by the current Workflow
+v0.1.2 repair candidate. Both remain pending Human review for FIX1.
 
 ## 7. Knowledge-State Boundary
 
@@ -308,12 +309,12 @@ belong in later authorized artifacts and do not receive authority here.
 ## 16. Lifecycle and Review
 
 - **Current Candidate Status:** IN_DEVELOPMENT
-- **Current Artifact Status:** APPROVED_AS_CANDIDATE — C1 status-consistency repair only
+- **Current Artifact Status:** APPROVED_AS_CANDIDATE — FINAL CROSS-ARTIFACT REVIEW FIX1 only
 - **Current RALPH Pass:** Run-01
-- **Next Required Gate:** Exact commit review for the approved C1 repair and separately approved Artifact 8
+- **Next Required Gate:** Separate exact commit review and authorization for the approved v0.1.2 FIX1 repair candidates
 - **Creation State:** Agent Charter v0.1 authored within the exact allowlist
-- **Review State:** Human review of the C1 repair completed; prior v0.1 approval evidence remains historical
-- **Approval State:** APPROVED for the v0.1.1 C1 repair only; prior v0.1 candidate approval is preserved below
+- **Review State:** FINAL CROSS-ARTIFACT REVIEW FIX1 awaits independent and Human review; earlier approvals remain historical evidence
+- **Approval State:** PENDING for v0.1.2 FIX1; prior v0.1 and v0.1.1 candidate approvals are preserved below
 - **Revision Trigger:** Human-required correction, discovered conflict, changed
   baseline, or separately authorized scope change
 - **Periodic Review Requirement:** Before any later implementation decision and
@@ -323,10 +324,10 @@ belong in later authorized artifacts and do not receive authority here.
 - **Historical Evidence Handling:** Preserve evidence and do not transfer old
   approvals, tests, or operational states to this candidate
 - **Review Evidence Location:** This artifact and the Run-01 validation report
-- **Unresolved Matters:** Artifact 8 exact commit, complete package review, and
-  all implementation or operational decisions
-- **Required Human Owner Decision:** Review this C1 status-consistency repair
-  only and record acceptance, required revision, or rejection
+- **Unresolved Matters:** Complete package review and all implementation or
+  operational decisions
+- **Required Human Owner Decision:** Completed — v0.1.2 FIX1 approved as an
+  individual repair candidate only
 
 Review of this charter does not approve the remaining artifacts or the complete
 candidate package.
@@ -359,6 +360,35 @@ evidence remain unchanged.
 | Disable and Rollback | Disable triggers, safe shutdown, restoration, and rollback evidence |
 
 This charter does not duplicate, replace, or authorize those artifacts.
+
+## 19B. FIX1 Development Pass Evidence
+
+- **Agent ID:** AI Employee 001
+- **Artifact:** Agent Charter v0.1.2
+- **Pass Number:** Run-02
+- **Repair ID:** FINAL-CROSS-ARTIFACT-REVIEW-FIX1
+- **File Modification Allowlist:** `agents/knowledge-base-administrator/agent-charter.md`
+- **Rule / Template Version:** `rules/ai-employee-development.md` v0.1; `templates/agent-charter.md`
+- **Change Summary:** Reconciled post-Artifact-8 package status, current cross-artifact references, and current review metadata without changing charter behavior.
+- **Evidence Used:** Committed eight-artifact baseline at `17a7f342c03c6810e09e08e303ad743668913450`; independent FIX1 Spec and Standards review findings.
+- **Check Results:** Exact eight-file allowlist PASS; `git diff --check` PASS; stale-state scan 0; placeholder scan 0; historical approval-field diff 0.
+- **Unresolved Matters:** Human review of v0.1.2; complete package approval; implementation and operational decisions.
+- **End State:** READY_FOR_HUMAN_REVIEW; Candidate Package remains IN_DEVELOPMENT.
+- **Timestamp:** 2026-08-08 America/Los_Angeles
+- **Required Human Owner Decision:** APPROVE, REVISE, or REJECT Agent Charter v0.1.2 FIX1 only.
+
+This evidence record is not Human approval and grants no authority.
+
+## 19C. FIX1 Human Owner Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Agent Charter v0.1.2 FIX1 repair candidate only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — FINAL CROSS-ARTIFACT REVIEW FIX1
+- **Evidence Reviewed:** Independent Spec and Standards reviews with NO FINDINGS; Run-02 evidence in this artifact
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT` and is not approved
+- **Authority Effect:** None; no Agent, data, tool, Runtime, deployment, or production authority is granted
 
 ## 19A. C1 Status-Consistency Repair Approval Record
 

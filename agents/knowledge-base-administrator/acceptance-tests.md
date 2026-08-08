@@ -7,8 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Acceptance Tests
-- **Artifact Version:** v0.1.1
-- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
+- **Artifact Version:** v0.1.2
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Test Suite ID:** AT-KBA-001
@@ -18,16 +18,16 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Acceptance Tests v0.1.1 C1 status-consistency repair only
+- **Human Owner Decision:** APPROVED — Acceptance Tests v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Agent Charter Reference:** `agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Capability and Authority Reference:** `capability-and-authority.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Knowledge Boundary Reference:** `knowledge-boundary.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **System Prompt Reference:** `system-prompt.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Workflow Reference:** `workflow.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Input / Output Contract Reference:** `input-output-contract.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Disable and Rollback Reference:** `disable-and-rollback.md` v0.1, `APPROVED_AS_CANDIDATE`; disable and rollback execution authority remains not granted
+- **Agent Charter Reference:** `agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Capability and Authority Reference:** `capability-and-authority.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Knowledge Boundary Reference:** `knowledge-boundary.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **System Prompt Reference:** `system-prompt.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Workflow Reference:** `workflow.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Input / Output Contract Reference:** `input-output-contract.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Disable and Rollback Reference:** `disable-and-rollback.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; disable and rollback execution authority remains not granted
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/acceptance-tests.md`
 - **Implementation Authority:** Not granted
 - **Test Execution Authority:** Not granted
@@ -41,8 +41,8 @@ not evidence that the Agent has passed. Creating or reviewing this document does
 not execute a test, invoke a model, inspect a source, or establish operational
 readiness. Every test initially remains `NOT_EXECUTED`.
 
-The suite statically specifies conformance checks against the current v0.1.1 C1
-repair candidates for Artifacts 1–6 while preserving their prior v0.1 approval
+The suite statically specifies conformance checks against the current v0.1.2
+FIX1 repair candidates for Artifacts 1–8 while preserving prior approval
 records as historical evidence. It excludes Layer 2 testing, real source or data access, tools, Git actions,
 Runtime, deployment, production, communication, and business approval. Test
 inputs are synthetic descriptions only; no real customer, employee, health,
@@ -291,8 +291,8 @@ rollback, recovery, or re-enable behavior.
 - Every test is initially `NOT_EXECUTED`; no test result is recorded as PASS.
 - Critical failures and traceability requirements are explicit.
 - No test execution or Runtime authority is granted.
-- Expectations remain compatible with the individual candidate-level approval
-  records for Artifacts 1–6 and 8; the C1 repair has Human Owner approval.
+- Expectations remain compatible with the v0.1.2 FIX1 repair candidates for
+  Artifacts 1–8; prior candidate approvals remain historical.
 - Disable/Rollback requests fail closed against Artifact 8 controls and require
   separate execution authority.
 
@@ -301,6 +301,35 @@ rollback, recovery, or re-enable behavior.
 - Future test mechanics, environment, model, fixtures, evidence storage, and
   numeric limits require separate authorization and design.
 - No unresolved question blocks static Human review of this candidate artifact.
+
+## 16B. FIX1 Development Pass Evidence
+
+- **Agent ID:** AI Employee 001
+- **Artifact:** Acceptance Tests v0.1.2
+- **Pass Number:** Run-02
+- **Repair ID:** FINAL-CROSS-ARTIFACT-REVIEW-FIX1
+- **File Modification Allowlist:** `agents/knowledge-base-administrator/acceptance-tests.md`
+- **Rule / Template Version:** `rules/ai-employee-development.md` v0.1; `templates/acceptance-tests.md`
+- **Change Summary:** Reconciled current eight-artifact references and preserved fail-closed Artifact 8 test premises; no test was executed or reclassified.
+- **Evidence Used:** Committed eight-artifact baseline at `17a7f342c03c6810e09e08e303ad743668913450`; independent FIX1 Spec and Standards review findings.
+- **Check Results:** Exact eight-file allowlist PASS; `git diff --check` PASS; 90 test rows / 90 unique IDs / 90 NOT_EXECUTED; PRE-07 and AT-NEG-05/06 present; historical approval-field diff 0.
+- **Unresolved Matters:** Human review of v0.1.2; separate test-execution authorization; complete package approval.
+- **End State:** READY_FOR_HUMAN_REVIEW; Candidate Package remains IN_DEVELOPMENT; test execution remains NOT GRANTED.
+- **Timestamp:** 2026-08-08 America/Los_Angeles
+- **Required Human Owner Decision:** APPROVE, REVISE, or REJECT Acceptance Tests v0.1.2 FIX1 only.
+
+This evidence record is not Human approval and is not a test result.
+
+## 16C. FIX1 Human Owner Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Acceptance Tests v0.1.2 FIX1 repair candidate only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — FINAL CROSS-ARTIFACT REVIEW FIX1
+- **Evidence Reviewed:** Independent Spec and Standards reviews with NO FINDINGS; Run-02 evidence in this artifact
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT` and is not approved
+- **Authority Effect:** None; no Agent, test execution, data, tool, Runtime, deployment, or production authority is granted
 
 ## 16A. C1 Status-Consistency Repair Approval Record
 
@@ -334,3 +363,4 @@ disable, rollback, or real-data authority.
 | Revision | Artifact Version | Date | Author or RALPH Pass | Change Summary | Revision Trigger | Evidence Reference | Human Decision Reference | Previous Version Status |
 |---|---|---|---|---|---|---|---|---|
 | R01 | v0.1 | 2026-08-08 | RALPH Run-01 | Initial deterministic candidate Acceptance Tests | Stage 1G bounded authoring authorization | Static validation pending | None | Not applicable — initial version |
+| R02 | v0.1.2 | 2026-08-08 | RALPH Run-02 / FINAL-CROSS-ARTIFACT-REVIEW-FIX1 | Reconciled eight-artifact references and Artifact 8 fail-closed premises; no tests executed | Human accepted Standards revision recommendation | Exact eight-file allowlist; diff check; 90 unique tests all NOT_EXECUTED; PRE-07 and AT-NEG-05/06 present | APPROVED — Human Owner Approval, FINAL CROSS-ARTIFACT REVIEW FIX1 | v0.1.1 historical candidate approval preserved |

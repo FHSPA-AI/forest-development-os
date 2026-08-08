@@ -7,8 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Workflow
-- **Artifact Version:** v0.1.1
-- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
+- **Artifact Version:** v0.1.2
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Workflow ID:** WF-KBA-001
@@ -19,13 +19,13 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Workflow v0.1.1 C1 status-consistency repair only
+- **Human Owner Decision:** APPROVED — Workflow v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Related Knowledge Boundary:** `agents/knowledge-base-administrator/knowledge-boundary.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
-- **Related System Prompt:** `agents/knowledge-base-administrator/system-prompt.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Related Knowledge Boundary:** `agents/knowledge-base-administrator/knowledge-boundary.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
+- **Related System Prompt:** `agents/knowledge-base-administrator/system-prompt.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
 - **Development Layer:** Layer 1 — Codex Development Layer
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/workflow.md`
 - **Implementation Authority:** Not granted
@@ -34,9 +34,9 @@
 - **Deployment Authority:** Not granted
 
 This artifact defines ordered candidate behavior only. All eight required
-artifacts now exist and have individual candidate-level approval records. The
-complete package remains `IN_DEVELOPMENT` pending Artifact 8 exact commit and
-final cross-artifact and governance review.
+artifacts are committed and retain their historical candidate-level approval
+records. This v0.1.2 repair candidate is individually approved; the complete package
+remains `IN_DEVELOPMENT` and is not approved.
 
 ## 2. Workflow Purpose and Scope
 
@@ -410,9 +410,9 @@ a new, exact, bounded authorization.
 ## 20. Lifecycle and Revision
 
 - **Creation State:** IN_DEVELOPMENT
-- **Current Artifact Status:** APPROVED_AS_CANDIDATE — C1 status-consistency repair only
+- **Current Artifact Status:** APPROVED_AS_CANDIDATE — FINAL CROSS-ARTIFACT REVIEW FIX1 only
 - **Current RALPH Pass:** Run-01
-- **Next Required Gate:** Exact commit review for the approved C1 repair and separately approved Artifact 8
+- **Next Required Gate:** Separate exact commit review and authorization for the approved v0.1.2 FIX1 repair candidates
 - **Revision Trigger:** Human revision decision, artifact conflict, governing
   rule change, or material workflow ambiguity
 - **Periodic Review Requirement:** No automatic interval is invented; review on
@@ -420,8 +420,8 @@ a new, exact, bounded authorization.
 - **Retirement Trigger:** Human decision that the role or workflow is obsolete
 - **Historical Evidence Handling:** Preserve immutable status and do not transfer
   historical approval, tests, Runtime, or deployment state
-- **Disable Trigger Reference:** `disable-and-rollback.md` v0.1, individually approved as candidate; execution authority remains not granted
-- **Rollback Trigger Reference:** `disable-and-rollback.md` v0.1, individually approved as candidate; execution authority remains not granted
+- **Disable Trigger Reference:** `disable-and-rollback.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; execution authority remains not granted
+- **Rollback Trigger Reference:** `disable-and-rollback.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; execution authority remains not granted
 - **Re-enable Boundary:** Separate Human Owner authorization required
 
 This Workflow does not execute disable, rollback, re-enable, tests, Runtime, or
@@ -457,7 +457,7 @@ This artifact is complete for Human review when:
 - no automatic action follows Human approval;
 - no tool, data, source, Git, Layer 2, Runtime, or deployment authority is
   granted; and
-- the Workflow remains compatible with the current v0.1.1 C1 repair candidates
+- the Workflow remains compatible with the current v0.1.2 FIX1 repair candidates
   for Artifacts 1–4; their prior v0.1 approval records remain historical.
 
 ## 23. Assumptions and Unresolved Questions
@@ -466,12 +466,41 @@ This artifact is complete for Human review when:
 - No source, data, repository, tool, communication channel, or environment is
   approved for actual Agent use by this artifact.
 - Logical interface semantics are defined in the `input-output-contract.md`
-  v0.1.1 C1 repair candidate; its prior v0.1 approval record remains historical,
+  v0.1.2 FIX1 repair candidate; prior approval records remain historical,
   and no Runtime transport or implementation schema is authorized.
-- Acceptance Tests and Disable and Rollback now exist and have individual
-  candidate-level approval records; this does not approve the complete package.
+- Acceptance Tests and Disable and Rollback exist as individually approved
+  v0.1.2 FIX1 repair candidates; this does not approve the complete package.
 - Human review availability is assumed; absence of an authorized reviewer is a
   blocking condition.
+
+## 24B. FIX1 Development Pass Evidence
+
+- **Agent ID:** AI Employee 001
+- **Artifact:** Workflow v0.1.2
+- **Pass Number:** Run-02
+- **Repair ID:** FINAL-CROSS-ARTIFACT-REVIEW-FIX1
+- **File Modification Allowlist:** `agents/knowledge-base-administrator/workflow.md`
+- **Rule / Template Version:** `rules/ai-employee-development.md` v0.1; `templates/workflow.md`
+- **Change Summary:** Reconciled post-Artifact-8 lifecycle text and current cross-artifact references without changing workflow states or decisions.
+- **Evidence Used:** Committed eight-artifact baseline at `17a7f342c03c6810e09e08e303ad743668913450`; independent FIX1 Spec and Standards review findings.
+- **Check Results:** Exact eight-file allowlist PASS; `git diff --check` PASS; stale-state scan 0; placeholder scan 0; historical approval-field diff 0.
+- **Unresolved Matters:** Human review of v0.1.2; complete package approval; test execution and Runtime decisions.
+- **End State:** READY_FOR_HUMAN_REVIEW; Candidate Package remains IN_DEVELOPMENT.
+- **Timestamp:** 2026-08-08 America/Los_Angeles
+- **Required Human Owner Decision:** APPROVE, REVISE, or REJECT Workflow v0.1.2 FIX1 only.
+
+This evidence record is not Human approval and grants no workflow execution authority.
+
+## 24C. FIX1 Human Owner Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Workflow v0.1.2 FIX1 repair candidate only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — FINAL CROSS-ARTIFACT REVIEW FIX1
+- **Evidence Reviewed:** Independent Spec and Standards reviews with NO FINDINGS; Run-02 evidence in this artifact
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT` and is not approved
+- **Authority Effect:** None; no Agent, data, tool, Runtime, deployment, or production authority is granted
 
 ## 24A. C1 Status-Consistency Repair Approval Record
 
