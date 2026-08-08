@@ -7,7 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Knowledge Boundary
-- **Artifact Version:** v0.1
+- **Artifact Version:** v0.1.1
+- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Owner:** Human Owner / Forest House SPA CEO
@@ -15,17 +16,19 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-07
 - **Last Reviewed Date:** 2026-08-07
-- **Human Owner Decision:** APPROVED — Knowledge Boundary v0.1 only
+- **Human Owner Decision:** APPROVED — Knowledge Boundary v0.1.1 C1 status-consistency repair only
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1, `APPROVED_AS_CANDIDATE`
+- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/knowledge-boundary.md`
 - **Implementation Authority:** Not granted
 - **Deployment Authority:** Not granted
 
-This artifact defines candidate knowledge design only. The complete package
-remains `IN_DEVELOPMENT`; five required artifacts remain incomplete.
+This artifact defines candidate knowledge design only. All eight required
+artifacts now exist and have individual candidate-level approval records. The
+complete package remains `IN_DEVELOPMENT` pending Artifact 8 exact commit and
+final cross-artifact and governance review.
 
 ## 2. Knowledge Purpose and Default Rule
 
@@ -420,8 +423,9 @@ This artifact is complete for Human review when:
 - technical evidence is not confused with business authority;
 - model knowledge cannot create Forest authority;
 - no actual source, data, tool, storage, or Runtime access is granted; and
-- the design remains compatible with the approved Agent Charter and Capability
-  and Authority v0.1 artifacts.
+- the design remains compatible with the Agent Charter and Capability and
+  Authority v0.1.1 C1 repair candidates; their prior v0.1 approval records
+  remain historical.
 
 ## 25. Assumptions and Unresolved Questions
 
@@ -432,7 +436,19 @@ This artifact is complete for Human review when:
 - Future sensitive-data needs, if any, require separate privacy, security, and
   Human review.
 - System Prompt, Workflow, Input/Output Contract, Acceptance Tests, and Disable
-  and Rollback remain incomplete.
+  and Rollback now exist and have individual candidate-level approval records;
+  this does not approve the complete package.
+
+## 26A. C1 Status-Consistency Repair Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Knowledge Boundary v0.1.1 C1 status-consistency repair only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — C1-FIX2 Knowledge Boundary v0.1.1
+- **Evidence Reviewed:** SHA-256 `ad3deccbf4f838d9cd86b6599efe0cc95e19d450e8bd23511a95f23c7cb9d32b`
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT`
+- **Authority Effect:** None
 
 ## 26. Approval Record
 

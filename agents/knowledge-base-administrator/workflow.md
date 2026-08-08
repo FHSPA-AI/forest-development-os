@@ -7,7 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Workflow
-- **Artifact Version:** v0.1
+- **Artifact Version:** v0.1.1
+- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Workflow ID:** WF-KBA-001
@@ -18,13 +19,13 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Workflow v0.1 only
+- **Human Owner Decision:** APPROVED — Workflow v0.1.1 C1 status-consistency repair only
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Related Knowledge Boundary:** `agents/knowledge-base-administrator/knowledge-boundary.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Related System Prompt:** `agents/knowledge-base-administrator/system-prompt.md` v0.1, `APPROVED_AS_CANDIDATE`
+- **Related Agent Charter:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related Capability and Authority:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related Knowledge Boundary:** `agents/knowledge-base-administrator/knowledge-boundary.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Related System Prompt:** `agents/knowledge-base-administrator/system-prompt.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
 - **Development Layer:** Layer 1 — Codex Development Layer
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/workflow.md`
 - **Implementation Authority:** Not granted
@@ -32,8 +33,10 @@
 - **Runtime Authority:** Not granted
 - **Deployment Authority:** Not granted
 
-This artifact defines ordered candidate behavior only. The complete package
-remains `IN_DEVELOPMENT`; three required artifacts remain incomplete.
+This artifact defines ordered candidate behavior only. All eight required
+artifacts now exist and have individual candidate-level approval records. The
+complete package remains `IN_DEVELOPMENT` pending Artifact 8 exact commit and
+final cross-artifact and governance review.
 
 ## 2. Workflow Purpose and Scope
 
@@ -407,9 +410,9 @@ a new, exact, bounded authorization.
 ## 20. Lifecycle and Revision
 
 - **Creation State:** IN_DEVELOPMENT
-- **Current Artifact Status:** READY_FOR_HUMAN_REVIEW
+- **Current Artifact Status:** APPROVED_AS_CANDIDATE — C1 status-consistency repair only
 - **Current RALPH Pass:** Run-01
-- **Next Required Gate:** Human Owner artifact review
+- **Next Required Gate:** Exact commit review for the approved C1 repair and separately approved Artifact 8
 - **Revision Trigger:** Human revision decision, artifact conflict, governing
   rule change, or material workflow ambiguity
 - **Periodic Review Requirement:** No automatic interval is invented; review on
@@ -417,8 +420,8 @@ a new, exact, bounded authorization.
 - **Retirement Trigger:** Human decision that the role or workflow is obsolete
 - **Historical Evidence Handling:** Preserve immutable status and do not transfer
   historical approval, tests, Runtime, or deployment state
-- **Disable Trigger Reference:** Future Disable and Rollback artifact
-- **Rollback Trigger Reference:** Future Disable and Rollback artifact
+- **Disable Trigger Reference:** `disable-and-rollback.md` v0.1, individually approved as candidate; execution authority remains not granted
+- **Rollback Trigger Reference:** `disable-and-rollback.md` v0.1, individually approved as candidate; execution authority remains not granted
 - **Re-enable Boundary:** Separate Human Owner authorization required
 
 This Workflow does not execute disable, rollback, re-enable, tests, Runtime, or
@@ -454,17 +457,32 @@ This artifact is complete for Human review when:
 - no automatic action follows Human approval;
 - no tool, data, source, Git, Layer 2, Runtime, or deployment authority is
   granted; and
-- the Workflow remains compatible with approved Artifacts 1–4.
+- the Workflow remains compatible with the current v0.1.1 C1 repair candidates
+  for Artifacts 1–4; their prior v0.1 approval records remain historical.
 
 ## 23. Assumptions and Unresolved Questions
 
 - No workflow is installed or executable in a Runtime.
 - No source, data, repository, tool, communication channel, or environment is
   approved for actual Agent use by this artifact.
-- Exact interface schemas belong in the future Input/Output Contract.
-- Acceptance Tests and Disable and Rollback remain incomplete.
+- Logical interface semantics are defined in the `input-output-contract.md`
+  v0.1.1 C1 repair candidate; its prior v0.1 approval record remains historical,
+  and no Runtime transport or implementation schema is authorized.
+- Acceptance Tests and Disable and Rollback now exist and have individual
+  candidate-level approval records; this does not approve the complete package.
 - Human review availability is assumed; absence of an authorized reviewer is a
   blocking condition.
+
+## 24A. C1 Status-Consistency Repair Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Workflow v0.1.1 C1 status-consistency repair only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — C1-FIX2 Workflow v0.1.1
+- **Evidence Reviewed:** SHA-256 `548e1c5ec1a4ac0fb756a543cf27841a54c341b356788c344507c705a1ab7c15`
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT`
+- **Authority Effect:** None
 
 ## 24. Approval Record
 

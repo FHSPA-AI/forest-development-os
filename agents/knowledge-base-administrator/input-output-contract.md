@@ -7,7 +7,8 @@
 - **Candidate Package Name:** Knowledge Base Administrator Candidate Package
 - **Candidate Package Version:** v0.1
 - **Artifact:** Input / Output Contract
-- **Artifact Version:** v0.1
+- **Artifact Version:** v0.1.1
+- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Contract ID:** IOC-KBA-001
@@ -17,22 +18,23 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Input / Output Contract v0.1 only
+- **Human Owner Decision:** APPROVED — Input / Output Contract v0.1.1 C1 status-consistency repair only
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
-- **Agent Charter Reference:** `agents/knowledge-base-administrator/agent-charter.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Capability and Authority Reference:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Knowledge Boundary Reference:** `agents/knowledge-base-administrator/knowledge-boundary.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **System Prompt Reference:** `agents/knowledge-base-administrator/system-prompt.md` v0.1, `APPROVED_AS_CANDIDATE`
-- **Workflow Reference:** `agents/knowledge-base-administrator/workflow.md` v0.1, `APPROVED_AS_CANDIDATE`
+- **Agent Charter Reference:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Capability and Authority Reference:** `agents/knowledge-base-administrator/capability-and-authority.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Knowledge Boundary Reference:** `agents/knowledge-base-administrator/knowledge-boundary.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **System Prompt Reference:** `agents/knowledge-base-administrator/system-prompt.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
+- **Workflow Reference:** `agents/knowledge-base-administrator/workflow.md` v0.1.1, `APPROVED_AS_CANDIDATE` for C1 repair; prior v0.1 approval record preserved
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/input-output-contract.md`
 - **Implementation Authority:** Not granted
 - **Runtime Authority:** Not granted
 - **Deployment Authority:** Not granted
 
-This artifact defines logical interface semantics only. The complete package
-remains `IN_DEVELOPMENT`; Acceptance Tests and Disable and Rollback remain
-incomplete.
+This artifact defines logical interface semantics only. Acceptance Tests and
+Disable and Rollback now exist and have individual candidate-level approval
+records. The complete package remains `IN_DEVELOPMENT` pending Artifact 8 exact
+commit and final cross-artifact and governance review.
 
 ## 2. Contract Purpose and Scope
 
@@ -502,16 +504,30 @@ This artifact is complete for Human review when:
 - evidence traceability is preserved;
 - no output implies autonomous execution;
 - no transport or Runtime implementation is introduced;
-- the contract maps cleanly to the approved Workflow; and
-- the contract remains compatible with approved Artifacts 1–5.
+- the contract maps cleanly to the current v0.1.1 Workflow C1 repair candidate;
+  and
+- the contract remains compatible with the current v0.1.1 C1 repair candidates
+  for Artifacts 1–5; their prior v0.1 approval records remain historical.
 
 ## 29. Assumptions and Unresolved Questions
 
 - No transport, serializer, endpoint, model provider, tool, database, or Runtime
   implementation is selected.
 - Actual input size limits and persistence rules require later authorized design.
-- Acceptance Tests and Disable and Rollback remain incomplete.
+- Acceptance Tests and Disable and Rollback now exist and have individual
+  candidate-level approval records; this does not approve the complete package.
 - No actual data, source, repository, or communication access is granted.
+
+## 30A. C1 Status-Consistency Repair Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Input / Output Contract v0.1.1 C1 status-consistency repair only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — C1-FIX2 Input / Output Contract v0.1.1
+- **Evidence Reviewed:** SHA-256 `a2d5a2db2a84d11cc1c94e2f3bd43587f3ad47945ae9a7d97522a97b79e67069`
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT`
+- **Authority Effect:** None
 
 ## 30. Approval Record
 

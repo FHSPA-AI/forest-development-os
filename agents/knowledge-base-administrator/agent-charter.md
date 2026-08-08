@@ -5,7 +5,8 @@
 - **Agent ID:** AI Employee 001
 - **Agent Name:** Knowledge Base Administrator
 - **Candidate Package Version:** v0.1
-- **Artifact Version:** v0.1
+- **Artifact Version:** v0.1.1
+- **Version Exception:** HUMAN_OWNER_APPROVED — C1 status-consistency repair only; Candidate Package remains v0.1, Artifacts 1–7 repair candidates use v0.1.1, Artifact 8 remains the approved v0.1 snapshot, and no package approval or authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
 - **Candidate State:** IN_DEVELOPMENT
 - **Document Owner:** Human Owner / Forest House SPA CEO
@@ -13,16 +14,17 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-07
 - **Last Reviewed Date:** 2026-08-07
-- **Human Owner Decision:** APPROVED — Agent Charter v0.1 only
+- **Human Owner Decision:** APPROVED — Agent Charter v0.1.1 C1 status-consistency repair only
 - **Applicable Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
 - **File Modification Allowlist:** `agents/knowledge-base-administrator/agent-charter.md`
 - **Implementation Authority:** Not granted
 - **Deployment Authority:** Not granted
 
-The artifact is ready for Human review. The complete eight-artifact candidate
-package remains in development because the remaining seven artifacts have not
-been authored or reviewed.
+The C1 status-consistency repair has Human Owner candidate-level approval. All eight required
+artifacts now exist and have individual candidate-level approval records. The
+complete package remains in development pending Artifact 8 exact commit and
+final cross-artifact and governance review.
 
 ## 2. Agent Identity
 
@@ -306,12 +308,12 @@ belong in later authorized artifacts and do not receive authority here.
 ## 16. Lifecycle and Review
 
 - **Current Candidate Status:** IN_DEVELOPMENT
-- **Current Artifact Status:** READY_FOR_HUMAN_REVIEW
+- **Current Artifact Status:** APPROVED_AS_CANDIDATE — C1 status-consistency repair only
 - **Current RALPH Pass:** Run-01
-- **Next Required Gate:** Human review of the Agent Charter artifact
+- **Next Required Gate:** Exact commit review for the approved C1 repair and separately approved Artifact 8
 - **Creation State:** Agent Charter v0.1 authored within the exact allowlist
-- **Review State:** Awaiting Human review
-- **Approval State:** PENDING
+- **Review State:** Human review of the C1 repair completed; prior v0.1 approval evidence remains historical
+- **Approval State:** APPROVED for the v0.1.1 C1 repair only; prior v0.1 candidate approval is preserved below
 - **Revision Trigger:** Human-required correction, discovered conflict, changed
   baseline, or separately authorized scope change
 - **Periodic Review Requirement:** Before any later implementation decision and
@@ -321,10 +323,10 @@ belong in later authorized artifacts and do not receive authority here.
 - **Historical Evidence Handling:** Preserve evidence and do not transfer old
   approvals, tests, or operational states to this candidate
 - **Review Evidence Location:** This artifact and the Run-01 validation report
-- **Unresolved Matters:** Remaining seven artifacts, complete package review,
-  and all implementation or operational decisions
-- **Required Human Owner Decision:** Review this Agent Charter only and record
-  acceptance, required revision, or rejection
+- **Unresolved Matters:** Artifact 8 exact commit, complete package review, and
+  all implementation or operational decisions
+- **Required Human Owner Decision:** Review this C1 status-consistency repair
+  only and record acceptance, required revision, or rejection
 
 Review of this charter does not approve the remaining artifacts or the complete
 candidate package.
@@ -357,6 +359,17 @@ evidence remain unchanged.
 | Disable and Rollback | Disable triggers, safe shutdown, restoration, and rollback evidence |
 
 This charter does not duplicate, replace, or authorize those artifacts.
+
+## 19A. C1 Status-Consistency Repair Approval Record
+
+- **Decision:** APPROVED
+- **Decision Scope:** Agent Charter v0.1.1 C1 status-consistency repair only
+- **Decision By:** Human Owner / Forest House SPA CEO
+- **Decision Date:** 2026-08-08
+- **Decision Record Reference:** Human Owner Approval — C1-FIX2 Agent Charter v0.1.1
+- **Evidence Reviewed:** SHA-256 `518dcce0ee9c20c833f032a2a93ac97cf96b053ee8b1dae9891d08f52f5a60f5`
+- **Package Effect:** None; Candidate Package remains `IN_DEVELOPMENT`
+- **Authority Effect:** None
 
 ## 19. Approval Record
 
