@@ -8,9 +8,9 @@
 - **Candidate Package Version:** v0.1
 - **Artifact:** Input / Output Contract
 - **Artifact Version:** v0.1.2
-- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — all eight artifacts use v0.1.2 while Candidate Package remains v0.1; Package v0.1 is separately approved as candidate and no execution authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
-- **Candidate State:** IN_DEVELOPMENT
+- **Candidate State:** APPROVED_AS_CANDIDATE
 - **Contract ID:** IOC-KBA-001
 - **Contract Name:** Knowledge Administration Logical Interface Contract
 - **Owner:** Human Owner / Forest House SPA CEO
@@ -18,7 +18,9 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Input / Output Contract v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
+- **Human Owner Decision:** APPROVED — Input / Output Contract v0.1.2 FIX1 only; Package approval is recorded separately and grants no authority
+- **Candidate Package Decision:** APPROVED_AS_CANDIDATE — Package v0.1 only; Phase 5 architecture only; no interface execution authority
+- **Package Approval Reference:** `agent-charter.md` §19D
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
 - **Agent Charter Reference:** `agents/knowledge-base-administrator/agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
@@ -33,8 +35,9 @@
 
 This artifact defines logical interface semantics only. All eight required
 artifacts are committed and retain their historical candidate-level approval
-records. This v0.1.2 repair candidate is individually approved; the complete package
-remains `IN_DEVELOPMENT` and is not approved.
+records. This v0.1.2 repair candidate and Candidate Package v0.1 are approved
+as documented candidates. Phase 5 architecture is the only authorized next
+phase; no transport, interface execution, or operational authority is granted.
 
 ## 2. Contract Purpose and Scope
 

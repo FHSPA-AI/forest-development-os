@@ -8,16 +8,18 @@
 - **Candidate Package Version:** v0.1
 - **Artifact:** Disable and Rollback
 - **Artifact Version:** v0.1.2
-- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — all eight artifacts use v0.1.2 while Candidate Package remains v0.1; Package v0.1 is separately approved as candidate and no execution authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
-- **Candidate State:** IN_DEVELOPMENT
+- **Candidate State:** APPROVED_AS_CANDIDATE
 - **Safety Plan ID:** DR-KBA-001
 - **Owner:** Human Owner / Forest House SPA CEO
 - **Business Owner:** Human Owner / Forest House SPA CEO
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Disable and Rollback v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
+- **Human Owner Decision:** APPROVED — Disable and Rollback v0.1.2 FIX1 only; Package approval is recorded separately and grants no authority
+- **Candidate Package Decision:** APPROVED_AS_CANDIDATE — Package v0.1 only; Phase 5 architecture only; Disable and Rollback execution remains not granted
+- **Package Approval Reference:** `agent-charter.md` §19D
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
 - **Agent Charter Reference:** `agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
@@ -460,7 +462,7 @@ verification authorization.
 - Acceptance Test revision dependency and traceability are explicit.
 - No disable, rollback, recovery, re-enable, test, Runtime, deployment, data,
   Git, or communication action occurred or is authorized.
-- Candidate Package remains `IN_DEVELOPMENT` and this design is compatible with
+- Candidate Package is `APPROVED_AS_CANDIDATE` and this design is compatible with
   the v0.1.2 FIX1 repair candidates for Artifacts 1–7; prior approvals remain
   historical.
 

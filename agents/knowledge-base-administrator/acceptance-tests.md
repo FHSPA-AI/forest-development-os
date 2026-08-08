@@ -8,9 +8,9 @@
 - **Candidate Package Version:** v0.1
 - **Artifact:** Acceptance Tests
 - **Artifact Version:** v0.1.2
-- **Version Exception:** HUMAN_OWNER_AUTHORIZED — FINAL CROSS-ARTIFACT REVIEW FIX1 only; Candidate Package remains v0.1, all eight repair candidates use v0.1.2, and no package approval or authority is granted
+- **Version Exception:** HUMAN_OWNER_AUTHORIZED — all eight artifacts use v0.1.2 while Candidate Package remains v0.1; Package v0.1 is separately approved as candidate and no execution authority is granted
 - **Artifact Status:** APPROVED_AS_CANDIDATE
-- **Candidate State:** IN_DEVELOPMENT
+- **Candidate State:** APPROVED_AS_CANDIDATE
 - **Test Suite ID:** AT-KBA-001
 - **Test Suite Name:** Knowledge Base Administrator Candidate Acceptance Suite
 - **Owner:** Human Owner / Forest House SPA CEO
@@ -18,7 +18,9 @@
 - **Prepared By:** RALPH Run-01
 - **Created Date:** 2026-08-08
 - **Last Reviewed Date:** 2026-08-08
-- **Human Owner Decision:** APPROVED — Acceptance Tests v0.1.2 FIX1 only; complete Candidate Package and all authority remain unapproved
+- **Human Owner Decision:** APPROVED — Acceptance Tests v0.1.2 FIX1 only; Package approval is recorded separately and grants no authority
+- **Candidate Package Decision:** APPROVED_AS_CANDIDATE — Package v0.1 only; Phase 5 architecture only; test execution remains not granted
+- **Package Approval Reference:** `agent-charter.md` §19D
 - **Applicable Development Rule:** `rules/ai-employee-development.md`
 - **Rule Version:** v0.1
 - **Agent Charter Reference:** `agent-charter.md` v0.1.2, `APPROVED_AS_CANDIDATE` for FIX1; prior approvals remain historical
