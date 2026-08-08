@@ -28,6 +28,16 @@ analysis, and unverified facts remain here until governance is complete.
 Intake may support investigation and comparison but must not drive formal
 operations.
 
+## Registry
+
+The [Knowledge Register](registry/knowledge-register.md) is the Human-readable
+inventory of observed knowledge candidates and governed records. Its control
+rules and vocabularies are defined in [Registry Governance](registry/README.md).
+
+Registration describes repository state. It does not approve content, resolve
+authority, publish knowledge, authorize Agent access, or grant Runtime,
+deployment, or production permission.
+
 ## Content and Publication Status
 
 Content lifecycle:
